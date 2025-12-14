@@ -1,0 +1,21 @@
+{
+  "name": "sauceappddt",
+  "version": "1.0.0",
+  "description": "This is the project to practice Data Driven Testing framework using Playwright test framework on SauceApp application.",
+  "main": "index.js",
+  "scripts": {
+    "test" : "npx playwright test",
+    "show-report" : "npx allure serve allure-results"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^25.0.2"
+  },
+  "dependencies": {
+    "allure-playwright": "^3.4.3"
+  }
+}
